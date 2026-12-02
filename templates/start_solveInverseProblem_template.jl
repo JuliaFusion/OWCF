@@ -243,6 +243,10 @@
 #                 e.g. include collision physics or ICRF as prior information, or to rescale the weight functions using a reference fast-ion distribution.
 #                 Otherwise, please leave unspecified - Float64
 # R_of_interest_units - The units of R_of_interest. Please see OWCF/misc/convert_units.jl for lists of all accepted units of measurement in the OWCF. - String 
+# save_used_weights_and_measurements - If set to true, the actual weight functions and measurements used to solve the inverse problem will be saved and included 
+#                                      in the output file. The weight functions will be saved as the total weight matrix with size 
+#                                      (N_used_measurements, N_reconstruction_space_grid_points) and the measurements will be saved as one long vector with 
+#                                      size (N_used_measurements,). - Bool
 # saveInHDF5format - If set to true, the output of the solveInverseProblem.jl script will be saved in .hdf5 file format, instead of .jld2 file format. - Bool 
 # scriptSources_W - A Vector of Strings with the same length as the 'filepaths_W' input variable. Each element of the 
 #                   'scriptSources_W' input variable informs the algorithm with which OWCF script the corresponding element 
@@ -359,6 +363,7 @@ end=#
     end
     R_of_interest = nothing
     R_of_interest_units = "m"
+    save_used_weights_and_measurements = false
     saveInHDF5format = false
     scriptSources_W = ["",""]
     tokamak = ""
