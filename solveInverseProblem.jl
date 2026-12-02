@@ -2145,6 +2145,12 @@ if collision_physics_reg
     write(myfile,"coll_phys_ne",thermal_electron_densities)
     write(myfile,"coll_phys_rho",rho_of_interests)
 end
+if save_used_weights_and_measurements
+    write(myfile, "W_hathat", W_hh)
+    write(myfile, "S_hathat", S_hh)
+    write(myfile, "W_hat_max", Whm)
+    write(myfile, "S_hat_max", Shm)
+end
 close(myfile)
 
 append!(timestamps,time()) # The timestamp when the output data has been saved
