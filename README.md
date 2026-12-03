@@ -35,7 +35,7 @@ After downloading and installing JuliaUp, to ensure that the OWCF will be workin
 Afterwards, to start Julia, simply type `julia` in your command-line terminal.
 
 ### 1.2 Python
-Since the OWCF can utilize the DRESS code [J. Eriksson *et al* 2016 Comp. Phys. Comm. **199** 40-46], written in Python, when computing expected neutron and gamma-ray product energies for fusion reactions, a Python executable needs to be provided to connect Julia with Python. In addition, to ensure correct functionality, **we recommend Python version 3.12.10**.
+Since the OWCF can utilize the DRESS code [J. Eriksson *et al* 2016 Comp. Phys. Comm. **199** 40-46], written in Python, when computing expected neutron and gamma-ray product energies for fusion reactions, a Python executable needs to be provided to connect Julia with Python. In addition, to ensure correct functionality, **we recommend Python version 3.13.5**.
 
 ### 1.3 Python packages
 The **numpy**, **scipy** and **pandas** Python packages need to be installed for your Python executable. Furthermore, if you want to use TRANSP [Breslau J., Gorelenkova M., Poli F., Sachdev J., Pankin A. and Perumpilly G. 2018 TRANSP (https://doi.org/10.11578/dc.20180627.4)] output files in .cdf file format as input files to load thermal plasma data from when computing e.g. neutron/gamma-ray energies, the **netCDF4** package also needs to be installed for your Python executable. To install these Python packages, run the following commands in your command-line terminal (replace 'python' and 'pip' with your specific Python executable and Python package manager, if you have any):
@@ -186,5 +186,5 @@ Other data in the misc/ folder includes: default_temp_n_dens.png, eqdsk_file_bre
 ## Good luck! Please consult the OWCF_manual.pdf, howToInstallJuliaAndTheOWCF_MacOS.pdf and howToInstallJuliaAndTheOWCF_Windows.pdf documents for further info.
 
 Henrik Järleblad
-A (very tired) postdoc
-September 11th, 2026
+A (old) postdoc
+December 3rd, 2026
