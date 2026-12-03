@@ -6,6 +6,8 @@
 
 scratch.jl
 
+.python-version
+
 # Ignore the following folders when updating the OWCF
 
 __pycache__/

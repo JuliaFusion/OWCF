@@ -313,9 +313,9 @@ if distributed
                     my_gcp = getGCP(FI_species; E=E, p=p, R=R, z=z)
 
                     if false # for de-bugging purposes. Should it be needed. If so, change to 'true'.
-                        o = get_orbit(M,my_gcp;wall=wall,store_path=false, verbose=verbose, extra_kw_args...)
+                        o = GuidingCenterOrbits.get_orbit(M, my_gcp; wall=wall, store_path=false, verbose=verbose, extra_kw_args...)
                     else
-                        o = get_orbit(M,my_gcp;wall=wall,store_path=false, extra_kw_args...)
+                        o = GuidingCenterOrbits.get_orbit(M, my_gcp; wall=wall, store_path=false, extra_kw_args...)
                     end
                     ip = first(findall(x-> x==p,p_array))
                     iR = first(findall(x-> x==R,R_array))
@@ -438,8 +438,9 @@ else # ... good luck
         if false # for de-bugging purposes. Should it be needed. If so, change to 'true'.
             o = get_orbit(M,my_gcp;wall=wall,store_path=false, verbose=verbose, extra_kw_args...)
         else
-            o = get_orbit(M,my_gcp;wall=wall,store_path=false, extra_kw_args...)
+            o = get_orbit(M, my_gcp;wall=wall,store_path=false, extra_kw_args...)
         end
+
         ip = first(findall(x-> x==p,p_array))
         iR = first(findall(x-> x==R,R_array))
         iz = first(findall(x-> x==z,z_array))

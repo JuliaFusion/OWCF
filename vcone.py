@@ -118,7 +118,7 @@ class ViewingCone(object):
         ip[iz<0]         = -1
         ip[iz>=self.NZ] = -1
 
-        outside = np.logical_not(np.in1d(ip, self.IP))
+        outside = np.logical_not(np.isin(ip, self.IP))
         ip[outside] = -1
 
         return ip
@@ -165,7 +165,7 @@ class ViewingCone(object):
         ip = self.get_poloidal_index(r, z)
         i_all_points = np.arange(len(ip))
         
-        inside = np.in1d(ip, self.IP)
+        inside = np.isin(ip, self.IP)
         ip = ip[inside]
 
         if len(ip) == 0:
